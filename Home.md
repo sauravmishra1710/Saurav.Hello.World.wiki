@@ -8,9 +8,10 @@ Welcome to the Saurav.Hello.World wiki!
 
 <p align="center">
   </br>
-  <a href="https://app.netlify.com/sites/saurav-hello-world/deploys"><img alt="Netlify Status" src="https://api.netlify.com/api/v1/badges/28e7b6b5-700f-4f3d-b6e1-dfe925e05ba1/deploy-status?style=flat-square" /></a><br>
-  View Deployment: https://saurav-hello-world.netlify.app
+  <a href="https://app.netlify.com/sites/saurav-hello-world/deploys"><img alt="Netlify Status" src="https://api.netlify.com/api/v1/badges/28e7b6b5-700f-4f3d-b6e1-dfe925e05ba1/deploy-status?style=flat-square" /></a>
+  <br>
 </p>
+
 </br>
 <p align="center">
   <a href="http://hits.dwyl.com/sauravmishra1710/SauravHelloWorld"><img alt="HitCounts" src="https://hits.dwyl.com/sauravmishra1710/SauravHelloWorld.svg?style=flat-square" /></a>
